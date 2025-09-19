@@ -1,4 +1,4 @@
-# Market Making Stackelberg Equilibrium Analysis
+# Market Making with Competition: a Stackelberg Equilibrium
 
 A comprehensive computational framework for analyzing market making competition with the Stackelberg equilibrium framework, featuring both ODE and Monte Carlo approaches.
 
