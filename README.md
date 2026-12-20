@@ -35,7 +35,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python compute.py        # about 3 minutes on 4 cores
 python make_figures.py   # a few seconds
-python validate.py       # optional
+python validate.py       # optional, about 15 minutes on 4 cores
 ```
 
 `compute.py` and `validate.py` use 4 processes (`N_PROC` in `compute.py`, `Pool(4)` in `validate.py`).
